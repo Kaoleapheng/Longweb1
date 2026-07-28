@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+          <link rel="stylesheet" 
+         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <style>
+            *{
+                box-sizing:border-box;
+            }
+            i{color:tomato}
+            h4,h3{font-size:3em;
+                text-shadow: 3px 3px gray;}
+            .u{
+                border-bottom:4px solid tomato;
+                padding-bottom:10px;
+            }
+                
+            table{
+             border:1px solid goldenrod;
+             box-shadow: 2px 2px gray;
+             width:100%;
+             border-collapse:collapse;
+             background-color:white;
+             margin: 20px;
+            }
+            thead{
+              background-color: black;
+              color:white;
+            }
+            thead td,tbody td{
+                padding:15px;
+            }
+            tr{
+                border-bottom: 2px solid gold;
+            }
+            .checkin{
+                color:green;
+                padding-right:10px
+            }
+            .pending{
+                color:orange;
+                padding-right:10px
+            }
+            .info>div{
+                border: 2px solid gold;
+                margin-right:25px;
+                padding: 25px;
+                box-shadow:2px 2px gray;
+            }
+            .info{
+                display: flex;
+            }
+            .info{
+          
+            }
+        </style>
+    </head>
+    <body>
+        <h3><span class="u"><i class="fa-solid fa-tachometer-alt">
+            </i>
+             Administrator Overview</span>
+        </h3>
+        <div class="info">
+            <div>
+                <span>Total Booking</span>
+                <div>120</div>
+            </div>
+            
+            <div>
+                <span>Avalible Room</span>
+            </div>
+
+            <div>
+                <span>Daily Revenus</span>
+            </div>
+        </div>
+        <h4><i class="fa-solid fa-clock-rotate-left">
+            </i>Recent Check-In</h4>
+        </h4>
+        <h4><i class="fa-solid fa-clock-rotate-left">
+            </i>Recent Check-Out
+        </h4>
+        <table>
+           <thead>
+               <tr>
+                   <td>i class="fa-solid fa-"Guest Name</td>
+                   <td>Room</td>
+                   <td>Status</td>
+               </tr>
+           </thead>
+           <tbody>
+                <tr>
+                     <td>Phea</td>
+                     <td>103</td>
+                     <td><i class="fa-solid fa-circle checkin"></i>Check In</td>
+               </tr>
+               <tr>
+                    <td>Leap</td>
+                    <td>201</td>
+                    <td><i class="fa-solid fa-circle pending"></i>pending</td>
+               </tr>
+               <tr>
+                <td>Heng</td>
+                <td>301</td>
+                <td><i class="fa-solid fa-circle checkin"></i>Check In</td>
+               </tr>
+           </tbody>
+        </table>
+    </body>
+</html>
